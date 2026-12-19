@@ -19,7 +19,7 @@
 - [x] **FirmGen Demonstration Video Evidence (`Demo/FirmGen_Demo.mp4`)**
   - Format: MP4 (`854 × 480`, video + audio), duration: `60.634 s` (`00:01:00`), size: `18,094,319` bytes (`18.10 MB` decimal / `17.26 MiB`).
   - GPS (`©xyz`) and device/camera (`meta`, `uuid`) metadata stripped losslessly from the copy; original file untouched.
-  - Visual/audio review approved by user for public upload.
+  - Visual/audio review approved by user; uploaded and verified on GitHub (`f3aef38`, HTTP `200`, `18,094,319` bytes).
 - [ ] **PCB Design Files & Schematics**
   - Design files, schematics, Gerber/fabrication outputs, and PCB renders/images pending.
   - *Note:* Existing local unstaged deletion of `pcb design (1).zip` is left untouched per user instructions.
@@ -54,5 +54,5 @@
 
 - [x] Connected to existing GitHub repository (`origin/main`)
 - [x] Unrelated local deletion (`pcb design (1).zip`) left unstaged and untouched
-- [ ] Approved files staged, committed (`"Add FirmGen demonstration video"`), and pushed to `main`
-- [ ] Upload and README link verified on GitHub
+- [x] Approved files staged, committed (`"Add FirmGen demonstration video"`, `f3aef38`), and pushed to `main`
+- [x] Upload and README link verified on GitHub (`HTTP 200`, `18,094,319` bytes)
