@@ -66,4 +66,4 @@
 - [x] Connected to existing GitHub repository (`origin/main`)
 - [x] Unrelated local deletion (`pcb design (1).zip`) left unstaged and untouched
 - [x] FirmGen demonstration video committed (`f3aef38`) and verified on GitHub (`HTTP 200`, `18,094,319` bytes)
-- [~] Six project images (`Images/`), `README.md`, and `SUBMISSION_CHECKLIST.md` staged for upload (`"Add prototype, PCB fabrication and Fusion 360 design images"`)
+- [x] Six project images (`Images/`), `README.md`, and `SUBMISSION_CHECKLIST.md` committed (`"Add prototype, PCB fabrication and Fusion 360 design images"`, `540751a`) and verified on GitHub (all 6 images + all 7 README links returned `HTTP 200` with exact byte lengths)
